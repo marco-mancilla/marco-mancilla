@@ -9,11 +9,11 @@ Building intelligent systems that connect software, hardware and data.
 </p>
 
 <p align="center">
-  <a href="TU_PORTAFOLIO">
+  <a href="https://marco-mancilla.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-blue?style=for-the-badge" />
   </a>
 
-  <a href="TU_LINKEDIN">
+  <a href="https://gt.linkedin.com/in/marco-rodrigo-mancilla-reyes-4a8a0b35b">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
   </a>
 
